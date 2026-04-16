@@ -1,0 +1,5 @@
+
+Este texto reemplaza todo lo anterior.
+Cada vez que ejecutes, se sobrescribe.
+Hola Mundo python
+Voy al final de la informacion sin borrar a los demasYa entendi no te elimine, segui escribiendo en el mismo archivo
