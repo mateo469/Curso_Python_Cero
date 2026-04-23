@@ -111,6 +111,19 @@ print(conocimiento)
 conocimiento.sort()
 print('fallas en el ordenamiento', conocimiento)
 
+#Ejemplo de una lista de numeros 
+list_numeros = [1,2,3,43,21,12,]
+#Filtrar en contrar el valor mas alto de la lista
+max_number = list_numeros[0]
+for i in list_numeros:
+    if i > max_number:
+        max_number = i
+print(f'Valor mas alto de la lista es: {max_number}')
+
+#Eliminar lista por completo
+list_numeros.clear()
+print(f'Lista de numeros {list_numeros}')
+
 #Solucionar el detalle del ordenamiento ignorando mayusculas y minusculas
 conocimiento.sort(key=str.lower)
 print('Lista correcta: ', conocimiento)

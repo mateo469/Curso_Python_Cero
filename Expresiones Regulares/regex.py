@@ -125,3 +125,8 @@ print(re.findall(r"\b[A-Z][a-z]+",parrafo))
 # Reemplazar múltiples espacios por uno solo
 texto = "Hola    mundo   en   Python"
 print(re.sub(r"\s+", " ", texto))  # "Hola mundo en Python"
+
+#Obtener los numeros de un texto
+text = "abc123xyz45"
+dat_encontrado= re.findall(r'\d+', text)
+print(f'\nNumeros encontrados: {dat_encontrado}')
