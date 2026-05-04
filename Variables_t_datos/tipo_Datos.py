@@ -23,5 +23,11 @@ def datos():
     sets = {1,2,3,4,'hello'}
     print(f'Sets, o conjnto {sets}')
 
+    x = frozenset({"apple", "banana", "cherry"})
+    print(type(x))
+    #Type date bytes
+    byt = bytes(5)
+    print(f'Tipo de datos tipo bytes: {type(byt)}')
+
 if __name__ == '__main__':
     datos()

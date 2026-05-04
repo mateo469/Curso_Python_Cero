@@ -69,3 +69,8 @@ edad = 12
 ticket= True
 acceso = 'Acceso permitido' if edad >=18 and ticket else 'Acceso denegado'
 print(f'Motrar resultado: {acceso}')
+
+#Compresion de lista
+lista = [1,2,3,4,5]
+resultado = ['Par' if n % 2 ==0 else 'Impar' for n in lista]
+print(f'Resulado : {resultado}')
