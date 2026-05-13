@@ -85,7 +85,6 @@ productos = [
     {"nombre": "Monitor", "precio": 800, "stock": 2},
     {"nombre": "USB", "precio": 100, "stock": 50}
 ]
-
 # Filtrar productos con stock > 0 y precio < 500
 disponibles = filter(lambda p: p['stock'] > 0 and p["precio"] <=500, productos)
 print("Productos diponibles y economicos")

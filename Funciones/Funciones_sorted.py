@@ -10,11 +10,8 @@ sorted() es una función integrada (built-in) que devuelve una nueva lista orden
 
 Sintaxis básica
 sorted(iterable, key=None, reverse=False)
-
 iterable: la secuencia que quieres ordenar (lista, tupla, cadena, diccionario, etc.).
-
 key (opcional): una función que define cómo comparar los elementos.
-
 reverse (opcional): si es True, ordena en orden descendente.
 """
 import os
@@ -56,7 +53,6 @@ personas = [
     {"nombre": "Ana", "edad": 20},
     {"nombre": "Carlos", "edad": 30}
 ]
-
 ordenado = sorted(personas, key=lambda x: x["edad"])
 print(f'Ordenado por edad: {ordenado}')
 

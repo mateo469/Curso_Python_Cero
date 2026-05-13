@@ -97,3 +97,8 @@ misifu = Gato("Misifu")
 print(firulais.dormir())
 print(firulais.moverse())
 print(firulais.hacer_sonido())
+
+#Imprimir las funciones del gato
+print(misifu.dormir())
+print(misifu.moverse())
+print(misifu.hacer_sonido())
