@@ -30,7 +30,7 @@ print('----------------------------------------\n')
 #Leer archivo en forma de lista
 with open(ruta,'r',encoding='utf-8') as file3:
     lineas = file3.readlines()
-    print(lineas)
+    print(f'Usando readlines: {lineas}')
 
 #Lectura de archivos CSV    
 """import csv
